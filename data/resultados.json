@@ -3,56 +3,56 @@
     "supergiros_sucre": "https://supergirossucre.com.co/",
     "chance_millonario": "https://www.chancemillonario.com/index.php"
   },
-  "actualizado_en": "2026-11-27T14:56:50-05:00",
+  "actualizado_en": "2026-11-28T13:57:11-05:00",
   "estado": "actualizado",
   "acumulados": [
     {
       "cifras": 3,
       "apuesta": "$5.000",
-      "valor": 96353688
+      "valor": 97594865
     },
     {
       "cifras": 3,
       "apuesta": "$2.000",
-      "valor": 39596958
+      "valor": 40857193
     },
     {
       "cifras": 3,
       "apuesta": "$3.000",
-      "valor": 43367800
+      "valor": 45534146
     },
     {
       "cifras": 3,
       "apuesta": "$1.000",
-      "valor": 17986043
+      "valor": 22025711
     },
     {
       "cifras": 4,
       "apuesta": "$5.000",
-      "valor": 935837882
+      "valor": 936324836
     },
     {
       "cifras": 4,
       "apuesta": "$2.000",
-      "valor": 338601758
+      "valor": 339072053
     },
     {
       "cifras": 4,
       "apuesta": "$3.000",
-      "valor": 578618841
+      "valor": 579469956
     },
     {
       "cifras": 4,
       "apuesta": "$1.000",
-      "valor": 756567282
+      "valor": 760413746
     }
   ],
-  "gran_acumulado_3": 197304489,
-  "gran_acumulado_4": 2609625763,
+  "gran_acumulado_3": 206011915,
+  "gran_acumulado_4": 2615280591,
   "principal": {
     "apuesta": "$6.000",
-    "valor": 2576489364,
-    "fecha": "27-11-2026"
+    "valor": 2636176658,
+    "fecha": "28-11-2026"
   },
   "resultados": [
     {
@@ -61,9 +61,29 @@
       "numero": "7840"
     },
     {
+      "nombre": "ANTIOQUEÑITA TARDE",
+      "fecha": "2026-11-27",
+      "numero": "4834"
+    },
+    {
+      "nombre": "CAFETERITO NOCHE",
+      "fecha": "2026-11-27",
+      "numero": "7559"
+    },
+    {
+      "nombre": "CAFETERITO TARDE",
+      "fecha": "2026-11-27",
+      "numero": "4777"
+    },
+    {
       "nombre": "CHONTICO DÍA",
       "fecha": "2026-11-27",
       "numero": "1800"
+    },
+    {
+      "nombre": "CHONTICO NOCHE",
+      "fecha": "2026-11-27",
+      "numero": "3144"
     }
   ],
   "notas": "Valores iniciales tomados de las páginas oficiales el 21 de octubre de 2026. El flujo automático debe validarlos antes de reemplazarlos.",
