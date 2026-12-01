@@ -3,87 +3,72 @@
     "supergiros_sucre": "https://supergirossucre.com.co/",
     "chance_millonario": "https://www.chancemillonario.com/index.php"
   },
-  "actualizado_en": "2026-11-29T14:13:54-05:00",
+  "actualizado_en": "2026-11-30T19:04:45-05:00",
   "estado": "actualizado",
   "acumulados": [
     {
       "cifras": 3,
       "apuesta": "$5.000",
-      "valor": 98944864
+      "valor": 99570859
     },
     {
       "cifras": 3,
       "apuesta": "$2.000",
-      "valor": 42189191
+      "valor": 42886367
     },
     {
       "cifras": 3,
       "apuesta": "$3.000",
-      "valor": 47821552
+      "valor": 48887432
     },
     {
       "cifras": 3,
       "apuesta": "$1.000",
-      "valor": 7000000
+      "valor": 9204352
     },
     {
       "cifras": 4,
       "apuesta": "$5.000",
-      "valor": 936845109
+      "valor": 937136842
     },
     {
       "cifras": 4,
       "apuesta": "$2.000",
-      "valor": 339587356
+      "valor": 339820045
     },
     {
       "cifras": 4,
       "apuesta": "$3.000",
-      "valor": 580354500
+      "valor": 580765309
     },
     {
       "cifras": 4,
       "apuesta": "$1.000",
-      "valor": 764231235
+      "valor": 766365229
     }
   ],
-  "gran_acumulado_3": 195955607,
-  "gran_acumulado_4": 2621018200,
+  "gran_acumulado_3": 200549010,
+  "gran_acumulado_4": 2624087425,
   "principal": {
     "apuesta": "$6.000",
-    "valor": 2705115247,
-    "fecha": "29-11-2026"
+    "valor": 2726082071,
+    "fecha": "30-11-2026"
   },
   "resultados": [
     {
       "nombre": "ANTIOQUEÑITA DÍA",
-      "fecha": "2026-11-28",
-      "numero": "2481"
+      "fecha": "2026-11-30",
+      "numero": "0449"
     },
     {
       "nombre": "ANTIOQUEÑITA TARDE",
-      "fecha": "2026-11-28",
-      "numero": "6472"
-    },
-    {
-      "nombre": "CAFETERITO NOCHE",
-      "fecha": "2026-11-28",
-      "numero": "7768"
-    },
-    {
-      "nombre": "CAFETERITO TARDE",
-      "fecha": "2026-11-28",
-      "numero": "0050"
+      "fecha": "2026-11-30",
+      "numero": "5867"
     },
     {
       "nombre": "CHONTICO DÍA",
-      "fecha": "2026-11-28",
-      "numero": "8889"
-    },
-    {
-      "nombre": "CHONTICO NOCHE",
-      "fecha": "2026-11-28",
-      "numero": "7997"
+      "fecha": "2026-11-30",
+      "numero": "8364"
     }
   ],
   "notas": "Valores iniciales tomados de las páginas oficiales el 21 de octubre de 2026. El flujo automático debe validarlos antes de reemplazarlos.",
