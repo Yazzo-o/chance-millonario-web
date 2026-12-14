@@ -3,8 +3,8 @@
     "supergiros_sucre": "https://supergirossucre.com.co/",
     "chance_millonario": "https://www.chancemillonario.com/index.php"
   },
-  "actualizado_en": "2026-12-12T21:54:16-05:00",
-  "estado": "actualizado",
+  "actualizado_en": "2026-12-13T21:29:17-05:00",
+  "estado": "actualizado-parcial",
   "acumulados": [
     {
       "cifras": 3,
@@ -51,41 +51,38 @@
   "gran_acumulado_4": 2687360621,
   "principal": {
     "apuesta": "$6.000",
-    "valor": 3372359718,
-    "fecha": "12-12-2026"
+    "valor": 3448186307,
+    "fecha": "13-12-2026"
   },
   "resultados": [
     {
       "nombre": "ANTIOQUEÑITA DÍA",
-      "fecha": "2026-12-11",
-      "numero": "6687"
+      "fecha": "2026-12-13",
+      "numero": "3887"
     },
     {
       "nombre": "ANTIOQUEÑITA TARDE",
-      "fecha": "2026-12-11",
-      "numero": "3946"
+      "fecha": "2026-12-13",
+      "numero": "3727"
     },
     {
       "nombre": "CAFETERITO NOCHE",
-      "fecha": "2026-12-11",
-      "numero": "9396"
-    },
-    {
-      "nombre": "CAFETERITO TARDE",
-      "fecha": "2026-12-11",
-      "numero": "6852"
+      "fecha": "2026-12-13",
+      "numero": "7594"
     },
     {
       "nombre": "CHONTICO DÍA",
-      "fecha": "2026-12-11",
-      "numero": "2460"
+      "fecha": "2026-12-13",
+      "numero": "5303"
     },
     {
       "nombre": "CHONTICO NOCHE",
-      "fecha": "2026-12-11",
-      "numero": "5368"
+      "fecha": "2026-12-13",
+      "numero": "8156"
     }
   ],
   "notas": "Valores iniciales tomados de las páginas oficiales el 21 de octubre de 2026. El flujo automático debe validarlos antes de reemplazarlos.",
-  "errores": []
+  "errores": [
+    "SuperGIROS: <urlopen error timed out>"
+  ]
 }
