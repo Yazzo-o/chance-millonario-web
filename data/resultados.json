@@ -3,86 +3,89 @@
     "supergiros_sucre": "https://supergirossucre.com.co/",
     "chance_millonario": "https://www.chancemillonario.com/index.php"
   },
-  "actualizado_en": "2026-12-13T21:29:17-05:00",
-  "estado": "actualizado-parcial",
+  "actualizado_en": "2026-12-16T00:01:30-05:00",
+  "estado": "actualizado",
   "acumulados": [
     {
       "cifras": 3,
       "apuesta": "$5.000",
-      "valor": 114313953
+      "valor": 117835761
     },
     {
       "cifras": 3,
       "apuesta": "$2.000",
-      "valor": 25919597
+      "valor": 28967407
     },
     {
       "cifras": 3,
       "apuesta": "$3.000",
-      "valor": 75485266
+      "valor": 21000000
     },
     {
       "cifras": 3,
       "apuesta": "$1.000",
-      "valor": 7000000
+      "valor": 13155050
     },
     {
       "cifras": 4,
       "apuesta": "$5.000",
-      "valor": 942549308
+      "valor": 943698981
     },
     {
       "cifras": 4,
       "apuesta": "$2.000",
-      "valor": 345309113
+      "valor": 346493772
     },
     {
       "cifras": 4,
       "apuesta": "$3.000",
-      "valor": 589751209
+      "valor": 591692947
     },
     {
       "cifras": 4,
       "apuesta": "$1.000",
-      "valor": 809750991
+      "valor": 819574205
     }
   ],
-  "gran_acumulado_3": 222718816,
-  "gran_acumulado_4": 2687360621,
+  "gran_acumulado_3": 180958218,
+  "gran_acumulado_4": 2701459905,
   "principal": {
     "apuesta": "$6.000",
-    "valor": 3448186307,
-    "fecha": "13-12-2026"
+    "valor": 3584733601,
+    "fecha": "16-12-2026"
   },
   "resultados": [
     {
       "nombre": "ANTIOQUEÑITA DÍA",
-      "fecha": "2026-12-13",
-      "numero": "3887"
+      "fecha": "2026-12-15",
+      "numero": "9905"
     },
     {
       "nombre": "ANTIOQUEÑITA TARDE",
-      "fecha": "2026-12-13",
-      "numero": "3727"
+      "fecha": "2026-12-15",
+      "numero": "9168"
     },
     {
       "nombre": "CAFETERITO NOCHE",
-      "fecha": "2026-12-13",
-      "numero": "7594"
+      "fecha": "2026-12-15",
+      "numero": "8231"
+    },
+    {
+      "nombre": "CAFETERITO TARDE",
+      "fecha": "2026-12-15",
+      "numero": "2820"
     },
     {
       "nombre": "CHONTICO DÍA",
-      "fecha": "2026-12-13",
-      "numero": "5303"
+      "fecha": "2026-12-15",
+      "numero": "7615"
     },
     {
       "nombre": "CHONTICO NOCHE",
-      "fecha": "2026-12-13",
-      "numero": "8156"
+      "fecha": "2026-12-15",
+      "numero": "9221"
     }
   ],
   "notas": "Valores iniciales tomados de las páginas oficiales el 21 de octubre de 2026. El flujo automático debe validarlos antes de reemplazarlos.",
-  "errores": [
-    "SuperGIROS: <urlopen error timed out>"
-  ]
+  "errores": []
 }
