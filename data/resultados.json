@@ -3,23 +3,23 @@
     "supergiros_sucre": "https://supergirossucre.com.co/",
     "chance_millonario": "https://www.chancemillonario.com/index.php"
   },
-  "actualizado_en": "2026-12-19T10:54:14-05:00",
+  "actualizado_en": "2026-12-21T15:14:32-05:00",
   "estado": "actualizado",
   "acumulados": [
     {
       "cifras": 3,
       "apuesta": "$5.000",
-      "valor": 123704922
+      "valor": 126118675
     },
     {
       "cifras": 3,
       "apuesta": "$2.000",
-      "valor": 14000000
+      "valor": 16038251
     },
     {
       "cifras": 3,
       "apuesta": "$3.000",
-      "valor": 21000000
+      "valor": 24225518
     },
     {
       "cifras": 3,
@@ -29,61 +29,36 @@
     {
       "cifras": 4,
       "apuesta": "$5.000",
-      "valor": 945831794
+      "valor": 946657677
     },
     {
       "cifras": 4,
       "apuesta": "$2.000",
-      "valor": 348493609
+      "valor": 349313046
     },
     {
       "cifras": 4,
       "apuesta": "$3.000",
-      "valor": 594820246
+      "valor": 596176720
     },
     {
       "cifras": 4,
       "apuesta": "$1.000",
-      "valor": 150000000
+      "valor": 155836889
     }
   ],
-  "gran_acumulado_3": 165704922,
-  "gran_acumulado_4": 2039145649,
+  "gran_acumulado_3": 173382444,
+  "gran_acumulado_4": 2047984332,
   "principal": {
     "apuesta": "$6.000",
-    "valor": 3777684425,
-    "fecha": "19-12-2026"
+    "valor": 3878967954,
+    "fecha": "21-12-2026"
   },
   "resultados": [
     {
       "nombre": "ANTIOQUEÑITA DÍA",
-      "fecha": "2026-12-18",
-      "numero": "9931"
-    },
-    {
-      "nombre": "ANTIOQUEÑITA TARDE",
-      "fecha": "2026-12-18",
-      "numero": "9624"
-    },
-    {
-      "nombre": "CAFETERITO NOCHE",
-      "fecha": "2026-12-18",
-      "numero": "5127"
-    },
-    {
-      "nombre": "CAFETERITO TARDE",
-      "fecha": "2026-12-18",
-      "numero": "4987"
-    },
-    {
-      "nombre": "CHONTICO DÍA",
-      "fecha": "2026-12-18",
-      "numero": "5719"
-    },
-    {
-      "nombre": "CHONTICO NOCHE",
-      "fecha": "2026-12-18",
-      "numero": "0313"
+      "fecha": "2026-12-21",
+      "numero": "1064"
     }
   ],
   "notas": "Valores iniciales tomados de las páginas oficiales el 21 de octubre de 2026. El flujo automático debe validarlos antes de reemplazarlos.",
