@@ -3,87 +3,87 @@
     "supergiros_sucre": "https://supergirossucre.com.co/",
     "chance_millonario": "https://www.chancemillonario.com/index.php"
   },
-  "actualizado_en": "2026-12-23T12:54:11-05:00",
+  "actualizado_en": "2026-12-24T12:44:02-05:00",
   "estado": "actualizado",
   "acumulados": [
     {
       "cifras": 3,
       "apuesta": "$5.000",
-      "valor": 129120074
+      "valor": 130641696
     },
     {
       "cifras": 3,
       "apuesta": "$2.000",
-      "valor": 14000000
+      "valor": 15283059
     },
     {
       "cifras": 3,
       "apuesta": "$3.000",
-      "valor": 28557714
+      "valor": 30842365
     },
     {
       "cifras": 3,
       "apuesta": "$1.000",
-      "valor": 7000000
+      "valor": 10927174
     },
     {
       "cifras": 4,
       "apuesta": "$5.000",
-      "valor": 947868423
+      "valor": 948382960
     },
     {
       "cifras": 4,
       "apuesta": "$2.000",
-      "valor": 350422457
+      "valor": 350964525
     },
     {
       "cifras": 4,
       "apuesta": "$3.000",
-      "valor": 597953349
+      "valor": 598867389
     },
     {
       "cifras": 4,
       "apuesta": "$1.000",
-      "valor": 156094919
+      "valor": 157711561
     }
   ],
-  "gran_acumulado_3": 178677788,
-  "gran_acumulado_4": 2052339148,
+  "gran_acumulado_3": 187694294,
+  "gran_acumulado_4": 2055926435,
   "principal": {
     "apuesta": "$6.000",
-    "valor": 4004580425,
-    "fecha": "23-12-2026"
+    "valor": 4078321131,
+    "fecha": "24-12-2026"
   },
   "resultados": [
     {
       "nombre": "ANTIOQUEÑITA DÍA",
-      "fecha": "2026-12-22",
-      "numero": "3124"
+      "fecha": "2026-12-23",
+      "numero": "8992"
     },
     {
       "nombre": "ANTIOQUEÑITA TARDE",
-      "fecha": "2026-12-22",
-      "numero": "7046"
+      "fecha": "2026-12-23",
+      "numero": "3632"
     },
     {
       "nombre": "CAFETERITO NOCHE",
-      "fecha": "2026-12-22",
-      "numero": "0982"
+      "fecha": "2026-12-23",
+      "numero": "3091"
     },
     {
       "nombre": "CAFETERITO TARDE",
-      "fecha": "2026-12-22",
-      "numero": "0216"
+      "fecha": "2026-12-23",
+      "numero": "0718"
     },
     {
       "nombre": "CHONTICO DÍA",
-      "fecha": "2026-12-22",
-      "numero": "5236"
+      "fecha": "2026-12-23",
+      "numero": "8228"
     },
     {
       "nombre": "CHONTICO NOCHE",
-      "fecha": "2026-12-22",
-      "numero": "6894"
+      "fecha": "2026-12-23",
+      "numero": "9783"
     }
   ],
   "notas": "Valores iniciales tomados de las páginas oficiales el 21 de octubre de 2026. El flujo automático debe validarlos antes de reemplazarlos.",
