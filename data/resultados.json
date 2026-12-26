@@ -3,52 +3,52 @@
     "supergiros_sucre": "https://supergirossucre.com.co/",
     "chance_millonario": "https://www.chancemillonario.com/index.php"
   },
-  "actualizado_en": "2026-12-25T12:45:01-05:00",
-  "estado": "actualizado",
+  "actualizado_en": "2026-12-26T11:51:31-05:00",
+  "estado": "actualizado-parcial",
   "acumulados": [
     {
       "cifras": 3,
       "apuesta": "$5.000",
-      "valor": 132148167
+      "valor": 132671108
     },
     {
       "cifras": 3,
       "apuesta": "$2.000",
-      "valor": 16532471
+      "valor": 17018869
     },
     {
       "cifras": 3,
       "apuesta": "$3.000",
-      "valor": 33022963
+      "valor": 33855967
     },
     {
       "cifras": 3,
       "apuesta": "$1.000",
-      "valor": 14727217
+      "valor": 7000000
     },
     {
       "cifras": 4,
       "apuesta": "$5.000",
-      "valor": 948889031
+      "valor": 949090586
     },
     {
       "cifras": 4,
       "apuesta": "$2.000",
-      "valor": 351497307
+      "valor": 351710025
     },
     {
       "cifras": 4,
       "apuesta": "$3.000",
-      "valor": 599734431
+      "valor": 600081333
     },
     {
       "cifras": 4,
       "apuesta": "$1.000",
-      "valor": 159287958
+      "valor": 159992517
     }
   ],
-  "gran_acumulado_3": 196430818,
-  "gran_acumulado_4": 2059408727,
+  "gran_acumulado_3": 190545944,
+  "gran_acumulado_4": 2060874461,
   "principal": {
     "apuesta": "$6.000",
     "valor": 4147462308,
@@ -87,5 +87,7 @@
     }
   ],
   "notas": "Valores iniciales tomados de las páginas oficiales el 21 de octubre de 2026. El flujo automático debe validarlos antes de reemplazarlos.",
-  "errores": []
+  "errores": [
+    "Chance Millonario: No se encontró acumulado acompañado por fecha."
+  ]
 }
