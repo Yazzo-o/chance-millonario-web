@@ -3,23 +3,23 @@
     "supergiros_sucre": "https://supergirossucre.com.co/",
     "chance_millonario": "https://www.chancemillonario.com/index.php"
   },
-  "actualizado_en": "2026-12-26T11:51:31-05:00",
+  "actualizado_en": "2026-12-27T12:22:59-05:00",
   "estado": "actualizado-parcial",
   "acumulados": [
     {
       "cifras": 3,
       "apuesta": "$5.000",
-      "valor": 132671108
+      "valor": 134488866
     },
     {
       "cifras": 3,
       "apuesta": "$2.000",
-      "valor": 17018869
+      "valor": 18453222
     },
     {
       "cifras": 3,
       "apuesta": "$3.000",
-      "valor": 33855967
+      "valor": 21000000
     },
     {
       "cifras": 3,
@@ -29,26 +29,26 @@
     {
       "cifras": 4,
       "apuesta": "$5.000",
-      "valor": 949090586
+      "valor": 949776467
     },
     {
       "cifras": 4,
       "apuesta": "$2.000",
-      "valor": 351710025
+      "valor": 352337084
     },
     {
       "cifras": 4,
       "apuesta": "$3.000",
-      "valor": 600081333
+      "valor": 601122532
     },
     {
       "cifras": 4,
       "apuesta": "$1.000",
-      "valor": 159992517
+      "valor": 161649634
     }
   ],
-  "gran_acumulado_3": 190545944,
-  "gran_acumulado_4": 2060874461,
+  "gran_acumulado_3": 180942088,
+  "gran_acumulado_4": 2064885717,
   "principal": {
     "apuesta": "$6.000",
     "valor": 4147462308,
