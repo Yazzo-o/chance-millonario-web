@@ -3,18 +3,18 @@
     "supergiros_sucre": "https://supergirossucre.com.co/",
     "chance_millonario": "https://www.chancemillonario.com/index.php"
   },
-  "actualizado_en": "2026-12-29T13:50:20-05:00",
-  "estado": "actualizado-parcial",
+  "actualizado_en": "2026-12-30T18:09:27-05:00",
+  "estado": "actualizado",
   "acumulados": [
     {
       "cifras": 3,
       "apuesta": "$5.000",
-      "valor": 136570746
+      "valor": 139415675
     },
     {
       "cifras": 3,
       "apuesta": "$2.000",
-      "valor": 19820752
+      "valor": 22047620
     },
     {
       "cifras": 3,
@@ -24,50 +24,53 @@
     {
       "cifras": 3,
       "apuesta": "$1.000",
-      "valor": 7000000
+      "valor": 11242727
     },
     {
       "cifras": 4,
       "apuesta": "$5.000",
-      "valor": 950532214
+      "valor": 951590616
     },
     {
       "cifras": 4,
       "apuesta": "$2.000",
-      "valor": 352917385
+      "valor": 353883975
     },
     {
       "cifras": 4,
       "apuesta": "$3.000",
-      "valor": 602032319
+      "valor": 603551872
     },
     {
       "cifras": 4,
       "apuesta": "$1.000",
-      "valor": 163215329
+      "valor": 165956699
     }
   ],
-  "gran_acumulado_3": 184391498,
-  "gran_acumulado_4": 2068697247,
+  "gran_acumulado_3": 193706022,
+  "gran_acumulado_4": 2074983162,
   "principal": {
     "apuesta": "$6.000",
-    "valor": 4273537131,
-    "fecha": "28-12-2026"
+    "valor": 4407981601,
+    "fecha": "30-12-2026"
   },
   "resultados": [
     {
       "nombre": "ANTIOQUEÑITA DÍA",
-      "fecha": "2026-12-28",
-      "numero": "9970"
+      "fecha": "2026-12-30",
+      "numero": "4305"
+    },
+    {
+      "nombre": "ANTIOQUEÑITA TARDE",
+      "fecha": "2026-12-30",
+      "numero": "9424"
     },
     {
       "nombre": "CHONTICO DÍA",
-      "fecha": "2026-12-28",
-      "numero": "7201"
+      "fecha": "2026-12-30",
+      "numero": "2642"
     }
   ],
   "notas": "Valores iniciales tomados de las páginas oficiales el 21 de octubre de 2026. El flujo automático debe validarlos antes de reemplazarlos.",
-  "errores": [
-    "Chance Millonario: No se encontró acumulado acompañado por fecha."
-  ]
+  "errores": []
 }
