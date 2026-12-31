@@ -3,56 +3,56 @@
     "supergiros_sucre": "https://supergirossucre.com.co/",
     "chance_millonario": "https://www.chancemillonario.com/index.php"
   },
-  "actualizado_en": "2026-12-30T18:09:27-05:00",
+  "actualizado_en": "2026-12-31T13:44:46-05:00",
   "estado": "actualizado",
   "acumulados": [
     {
       "cifras": 3,
       "apuesta": "$5.000",
-      "valor": 139415675
+      "valor": 141445897
     },
     {
       "cifras": 3,
       "apuesta": "$2.000",
-      "valor": 22047620
+      "valor": 23525077
     },
     {
       "cifras": 3,
       "apuesta": "$3.000",
-      "valor": 21000000
+      "valor": 23218296
     },
     {
       "cifras": 3,
       "apuesta": "$1.000",
-      "valor": 11242727
+      "valor": 15396159
     },
     {
       "cifras": 4,
       "apuesta": "$5.000",
-      "valor": 951590616
+      "valor": 952282128
     },
     {
       "cifras": 4,
       "apuesta": "$2.000",
-      "valor": 353883975
+      "valor": 354503497
     },
     {
       "cifras": 4,
       "apuesta": "$3.000",
-      "valor": 603551872
+      "valor": 604541486
     },
     {
       "cifras": 4,
       "apuesta": "$1.000",
-      "valor": 165956699
+      "valor": 167645180
     }
   ],
-  "gran_acumulado_3": 193706022,
-  "gran_acumulado_4": 2074983162,
+  "gran_acumulado_3": 203585429,
+  "gran_acumulado_4": 2078972291,
   "principal": {
     "apuesta": "$6.000",
-    "valor": 4407981601,
-    "fecha": "30-12-2026"
+    "valor": 4483613366,
+    "fecha": "31-12-2026"
   },
   "resultados": [
     {
@@ -66,9 +66,24 @@
       "numero": "9424"
     },
     {
+      "nombre": "CAFETERITO NOCHE",
+      "fecha": "2026-12-30",
+      "numero": "7958"
+    },
+    {
+      "nombre": "CAFETERITO TARDE",
+      "fecha": "2026-12-30",
+      "numero": "6934"
+    },
+    {
       "nombre": "CHONTICO DÍA",
       "fecha": "2026-12-30",
       "numero": "2642"
+    },
+    {
+      "nombre": "CHONTICO NOCHE",
+      "fecha": "2026-12-30",
+      "numero": "7610"
     }
   ],
   "notas": "Valores iniciales tomados de las páginas oficiales el 21 de octubre de 2026. El flujo automático debe validarlos antes de reemplazarlos.",
